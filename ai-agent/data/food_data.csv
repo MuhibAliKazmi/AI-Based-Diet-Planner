@@ -1,0 +1,37 @@
+name,calories,protein,carbs,fats,category
+Boiled Eggs,155,13,1.1,11,non-veg
+Oats,389,17,66,7,veg
+Grilled Chicken,165,31,0,3.6,non-veg
+Brown Rice,216,5,45,1.8,veg
+Lentil Soup,116,9,20,0.4,veg
+Apple,95,0.5,25,0.3,veg
+Almonds,579,21,22,50,veg
+Greek Yogurt,100,10,3.6,0.4,dairy
+Salmon,208,20,0,13,non-veg
+Tofu,144,17,3,9,veg
+Quinoa,222,8,39,3.6,veg
+Sweet Potato,103,2.3,24,0.2,veg
+Avocado,240,3,13,22,veg
+Turkey Breast,135,30,0,1,non-veg
+Chickpea Salad,269,14.5,45,4.2,veg
+Whole Wheat Pasta,174,7.5,37,0.8,gluten
+Cottage Cheese,206,28,8,6,dairy
+Banana,105,1.3,27,0.4,veg
+Peanut Butter,188,8,6,16,veg
+Spinach,23,2.9,3.6,0.4,veg
+Broccoli,55,3.7,11,0.6,veg
+Black Beans,227,15,41,0.9,veg
+Shrimp,99,24,0.2,0.3,non-veg
+Tuna,132,28,0,1,non-veg
+Milk,149,7.7,12,8,dairy
+Cheddar Cheese,113,7,0.4,9,dairy
+Gluten Free Toast,110,2,22,3,veg
+Beef Steak,271,25,0,19,non-veg
+Egg White Omelet,90,18,2,0.5,non-veg
+Hummus,166,8,14,10,veg
+Kale Smoothie,180,6,34,3,veg
+Rice Cakes,70,1,14,0.4,veg
+Paneer,265,18,6,20,dairy
+Seitan,104,21,4,2,gluten
+Cod Fish,105,23,0,0.9,non-veg
+Edamame,188,18,14,8,veg

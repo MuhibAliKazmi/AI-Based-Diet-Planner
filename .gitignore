@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Python
+ai-agent/venv/
+__pycache__/
+*.pyc
+
+# Build output
+dist/
+client/dist/
+
+# MongoDB (downloaded by run.sh on first run)
+.mongo/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
